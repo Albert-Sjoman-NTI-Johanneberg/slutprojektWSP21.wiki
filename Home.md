@@ -3,7 +3,7 @@ p.s Heads up jag har varit väldigt o motiverad till att plugga på distans så 
 
 
 04-24
-
+Kommer måste sova just nu
 
 v.12
 Idag jobbade jag med min inlog vy. Jag fokuserade på att fixa min login funktion med en lite dålig validering då man blir bort tagen från Webbaplication och kan inte komma tillbaka och testa igen men det är en bra start. Jag använde mig av lite CRUD-kod och fick webbaplicationen att skicka usernames och passwords till en server/databas där det kunde sparas för att authenticeras senare. Så det blev en ganska bra dag där jag kan nu enkelt och smidigt göra konton och skicka dem till servern och sedan logga in. Jag fixade ochså en public-mapp där jag lade min css-kod så min client kunde hämta informationen och göra min aplication inte död tråkig ut
