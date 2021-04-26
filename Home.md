@@ -1,4 +1,5 @@
 Welcome to the slutprojektWSP21 wiki!
+
 p.s Heads up jag har varit väldigt o motiverad till att plugga på distans så jag hamnade väldigt mycket efter. Men för några dagar sedan så fick jag tillbaka min energi och försökte ta tillbaka allt som jag missade att göra. Som du kan tänka dig så var det också Webbserverprogrameringen. Men jag satt väldigt länge i tre dagar och gjorde mitt bästa för att få en bra sida som skulle visa mina egenskaper. Jag vet att det är några saker som missas som t.ex Relativitets tabell och Yardock men jag ville bara säga att jag siktar på ett C och uppåt så om det är massa saker som jag ska fixa för att upnå det så kan jag fixa alla :)
 
 
